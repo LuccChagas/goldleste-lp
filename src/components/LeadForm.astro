@@ -1,0 +1,155 @@
+---
+---
+
+<section id="contato" class="relative bg-dark py-16 sm:py-20">
+  <div class="absolute inset-0 opacity-5">
+    <div class="absolute top-20 right-20 w-72 h-72 border border-gold-300 rounded-full"></div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Left: Text + Video -->
+      <div class="text-white animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl font-heading font-bold mb-4">
+          Descubra agora<br />como você pode<br /><span class="text-gold-gradient">financiar seu imóvel</span>
+        </h2>
+
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-gold-300 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span class="text-white/90">Parcelas que cabem no seu bolso</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-gold-300 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span class="text-white/90">Use FGTS como entrada</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-gold-300 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span class="text-white/90">Subsídio do Governo Federal</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-gold-300 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span class="text-white/90">Mesmo com score baixo, você pode tentar</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-gold-300 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            <span class="text-white/90">Atendimento especializado em MCMV</span>
+          </li>
+        </ul>
+
+      </div>
+
+      <!-- Right: Form -->
+      <div class="animate-on-scroll delay-200">
+        <div class="bg-white rounded-2xl shadow-2xl p-8" id="lead-form-container">
+          <!-- Form -->
+          <div id="lead-form">
+            <h3 class="text-xl font-heading font-bold text-dark mb-6 text-center">Faça sua análise gratuita</h3>
+
+            <form id="lead-form-el" class="space-y-4">
+              <div>
+                <input
+                  type="text"
+                  name="nome"
+                  placeholder="Seu nome completo"
+                  required
+                  class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-300 focus:border-transparent outline-none transition-all text-sm"
+                />
+              </div>
+              <div>
+                <input
+                  type="tel"
+                  name="whatsapp"
+                  id="whatsapp-input"
+                  placeholder="Seu WhatsApp"
+                  required
+                  class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-300 focus:border-transparent outline-none transition-all text-sm"
+                  maxlength="15"
+                />
+              </div>
+              <div>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Seu e-mail"
+                  required
+                  class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-300 focus:border-transparent outline-none transition-all text-sm"
+                />
+              </div>
+
+              <button
+                type="submit"
+                id="lead-submit-btn"
+                class="w-full bg-gold-300 hover:bg-gold-500 text-white font-bold py-4 rounded-lg text-lg transition-all duration-300 hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed shadow-lg"
+              >
+                Fazer análise agora
+              </button>
+            </form>
+          </div>
+
+          <!-- Success State (hidden by default) -->
+          <div id="lead-success" class="text-center py-8 hidden">
+            <div class="w-16 h-16 bg-gold-50 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-gold-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-dark mb-2">Recebemos seus dados!</h3>
+            <p class="text-gray-500">Em breve um especialista entrará em contato pelo WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script is:inline>
+  // Phone mask
+  var whatsInput = document.getElementById('whatsapp-input');
+  if (whatsInput) {
+    whatsInput.addEventListener('input', function() {
+      var value = this.value.replace(/\D/g, '');
+      if (value.length > 11) value = value.slice(0, 11);
+      if (value.length > 7) {
+        value = '(' + value.slice(0, 2) + ') ' + value.slice(2, 7) + '-' + value.slice(7);
+      } else if (value.length > 2) {
+        value = '(' + value.slice(0, 2) + ') ' + value.slice(2);
+      } else if (value.length > 0) {
+        value = '(' + value;
+      }
+      this.value = value;
+    });
+  }
+
+  // Form submit
+  var leadForm = document.getElementById('lead-form-el');
+  if (leadForm) {
+    leadForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var btn = document.getElementById('lead-submit-btn');
+      btn.textContent = 'Enviando...';
+      btn.disabled = true;
+
+      var formData = new FormData(this);
+      var nome = formData.get('nome');
+      var whatsapp = formData.get('whatsapp');
+      var email = formData.get('email');
+
+      // Simulate send (replace with real backend later)
+      setTimeout(function() {
+        document.getElementById('lead-form').classList.add('hidden');
+        document.getElementById('lead-success').classList.remove('hidden');
+      }, 1500);
+    });
+  }
+</script>

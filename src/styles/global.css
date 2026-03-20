@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-gold-50: #FFF8E7;
+  --color-gold-100: #FFDF85;
+  --color-gold-200: #E7D7C2;
+  --color-gold-300: #C49043;
+  --color-gold-400: #B6A029;
+  --color-gold-500: #AA7B46;
+  --color-gold-600: #8B6330;
+  --color-gold-700: #6B4A20;
+
+  --color-blue-500: #2B5FE0;
+  --color-blue-600: #2350C0;
+
+  --color-dark: #1E2A3A;
+  --color-gray-text: #333333;
+  --color-gray-light: #F5F5F5;
+
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* Scroll animations */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-on-scroll.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.animate-fade-up.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-scale-in {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.animate-scale-in.animated {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Delay classes */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+.delay-500 { transition-delay: 500ms; }
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Gold gradient for text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #C49043, #FFDF85, #AA7B46);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gold gradient for backgrounds */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #C49043, #FFDF85);
+}
+
+/* Phone mask */
+input[type="tel"]::placeholder {
+  color: #999;
+}

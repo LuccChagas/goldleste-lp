@@ -1,0 +1,68 @@
+---
+const steps = [
+  {
+    number: '1',
+    title: 'Você preenche o formulário',
+    description: 'Preencha seus dados básicos para iniciarmos a análise do seu perfil.',
+  },
+  {
+    number: '2',
+    title: 'Nossa equipe analisa seu perfil gratuitamente',
+    description: 'Verificamos suas condições para financiamento MCMV sem custo algum.',
+  },
+  {
+    number: '3',
+    title: 'Buscamos as melhores condições na MCMV',
+    description: 'Encontramos o maior subsídio e as melhores parcelas para você.',
+  },
+  {
+    number: '4',
+    title: 'Você escolhe o imóvel ideal e seguimos até a aprovação',
+    description: 'Acompanhamos todo o processo até você receber suas chaves.',
+  },
+];
+---
+
+<section id="como-funciona" class="py-16 sm:py-20 bg-white relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Image placeholder -->
+      <div class="animate-on-scroll hidden lg:block">
+        <div class="w-full aspect-square max-w-md mx-auto bg-gold-50 rounded-3xl border border-gold-200 flex items-center justify-center">
+          <img
+            src="/images/submake-dourado.png"
+            alt="Gold Leste"
+            class="w-48 h-48 object-contain"
+          />
+        </div>
+      </div>
+
+      <!-- Steps -->
+      <div>
+        <p class="text-sm font-semibold text-gold-300 uppercase tracking-wider mb-2 animate-on-scroll">Passo a passo</p>
+        <h2 class="text-3xl sm:text-4xl font-heading font-bold mb-10 animate-on-scroll">
+          <span class="text-dark">Como funciona o processo?</span>
+        </h2>
+
+        <div class="space-y-4">
+          {steps.map((step, i) => (
+            <div class={`animate-on-scroll delay-${(i + 1) * 100} bg-gold-50 rounded-xl p-5 flex items-start gap-4 border border-gold-200 hover:border-gold-300 transition-all duration-300 hover:shadow-md`}>
+              <div class="w-10 h-10 bg-gold-300 rounded-lg flex items-center justify-center flex-shrink-0">
+                <span class="text-white font-bold text-lg">{step.number}</span>
+              </div>
+              <div>
+                <h3 class="text-dark font-semibold text-sm sm:text-base">{step.title}</h3>
+                <p class="text-gray-500 text-xs mt-1">{step.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <p class="text-gray-400 text-xs mt-6 animate-on-scroll">
+          Mesmo que você já tenha tido uma negativa antes, <span class="text-gold-300 underline font-semibold">vale tentar novamente</span>.
+          As regras mudam e nossas análises são de um jeito diferente.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
