@@ -145,10 +145,24 @@
       var whatsapp = formData.get('whatsapp');
       var email = formData.get('email');
 
-      // Simulate send (replace with real backend later)
+      // Build WhatsApp message
+      var msg = 'Olá! Meu nome é ' + nome + ', gostaria de saber se consigo financiar meu imóvel pelo MCMV. Meu e-mail: ' + email;
+      var waNumber = '5511960362406';
+      var waUrl = 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(msg);
+
+      // TODO: Enviar para Google Sheets aqui (quando configurado)
+
+      // Show success briefly then redirect to WhatsApp
+      document.getElementById('lead-form').classList.add('hidden');
+      document.getElementById('lead-success').classList.remove('hidden');
+
+      // Track conversion on Meta Pixel
+      if (typeof fbq === 'function') {
+        fbq('track', 'Lead', { content_name: 'Formulário MCMV' });
+      }
+
       setTimeout(function() {
-        document.getElementById('lead-form').classList.add('hidden');
-        document.getElementById('lead-success').classList.remove('hidden');
+        window.open(waUrl, '_blank');
       }, 1500);
     });
   }
