@@ -150,7 +150,13 @@
       var waNumber = '5511960362406';
       var waUrl = 'https://wa.me/' + waNumber + '?text=' + encodeURIComponent(msg);
 
-      // TODO: Enviar para Google Sheets aqui (quando configurado)
+      // Enviar para Google Sheets
+      fetch('https://script.google.com/macros/s/AKfycbxOL5HQB1n6Sw6zrPQJDSetwybDn25Ull9F8MaNi6cK72YFFc3tNrY0iXezorSsgY1i8Q/exec', {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ nome: nome, whatsapp: whatsapp, email: email })
+      });
 
       // Show success briefly then redirect to WhatsApp
       document.getElementById('lead-form').classList.add('hidden');
