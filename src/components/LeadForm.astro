@@ -158,6 +158,21 @@
         body: JSON.stringify({ nome: nome, whatsapp: whatsapp, email: email })
       });
 
+      // Enviar para o C2S (CRM) via função do Netlify, que guarda o token da API
+      var params = new URLSearchParams(window.location.search);
+      fetch('/api/lead', {
+        method: 'POST',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nome: nome,
+          whatsapp: whatsapp,
+          email: email,
+          url: window.location.href,
+          utm_source: params.get('utm_source') || ''
+        })
+      }).catch(function() {});
+
       // Show success briefly then redirect to WhatsApp
       document.getElementById('lead-form').classList.add('hidden');
       document.getElementById('lead-success').classList.remove('hidden');
